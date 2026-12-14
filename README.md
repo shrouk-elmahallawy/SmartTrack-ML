@@ -45,8 +45,6 @@ The workflow includes:
 3. Open the Jupyter Notebook.
 4. Run all cells.
 
-## Limitations
-The study uses a synthetic dataset. Further evaluation using real-world student data is needed.
 
 ## Authors
 - Shorouq Medhat Elmahallawy
