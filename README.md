@@ -4,7 +4,7 @@
 SmartTrack is a machine learning-based approach designed to recommend suitable technical career tracks for students based on their skills and knowledge.
 
 ## Dataset
-- Synthetic dataset containing 10,000 records initially.
+- dataset containing 10,000 records initially.
 - 31 columns.
 - 9,900 records after removing duplicates.
 - 10 technical tracks.
